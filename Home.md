@@ -4,7 +4,7 @@ Fonte dos dados: https://data.world/laurel/world-happiness-report-data
 
 Basicamente, queremos descobrir a relação entre as variáveis. Por isso, vamos criar um mapa de correlação para nos ajudar a ter uma visão geral.
 
-![MapadeCorrelacao](https://user-images.githubusercontent.com/29600498/226112880-80b8f2bc-4da1-4435-a52c-5ba2b3cb5c52.png)
+![MapadeCorrelacao](https://user-images.githubusercontent.com/29600498/226113504-b65ab8c6-d35d-49ef-8898-03d5861f52ef.png)
 
 Agora, vamos às perguntas de negócio a serem respondidas.
 
