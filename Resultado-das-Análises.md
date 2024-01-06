@@ -14,7 +14,7 @@ Pergunta 1: O aumento do PIB per capita de um país afeta positivamente a expect
 
 Coeficiente de correlação com o método de Pearson: 0.84
 
-O resultado da correlação é bem alto, portanto as variáveis possuem uma forte correlação positiva
+O resultado da correlação é bem alto, portanto as variáveis possuem uma forte correlação positiva.
 
 Pergunta 2: Existe uma correlação entre a escala de vida e a conscientização do público em geral sobre a corrupção nos negócios e no governo? Qual a correlação entre essas duas variáveis?
 
@@ -22,7 +22,7 @@ Pergunta 2: Existe uma correlação entre a escala de vida e a conscientização
 
 Coeficiente de correlação com o método de Pearson: -0.42
 
-Vemos que a escada da vida e a conscientização do público sobre a corrupção possuem uma fraca correlação negativa
+Vemos que a escada da vida e a conscientização do público sobre a corrupção possuem uma correlação negativa
 
 Pergunta 3: O aumento na escala de vida tem algum efeito na média de felicidade entre o público em geral? Qual a correlação entre essas duas variáveis?
 
@@ -30,7 +30,7 @@ Pergunta 3: O aumento na escala de vida tem algum efeito na média de felicidade
 
 Coeficiente de correlação com o método de Pearson: 0.52
 
-Vemos que a escada da vida e a felicidade média geral possuem uma correlação positiva moderada
+Vemos que a escada da vida e a felicidade média geral possuem uma correlação positiva.
 
 Pergunta 4: O país com o menor índice de suporte social tem maior percepção de corrupção em relação às empresas e ao governo no país?
 
@@ -46,7 +46,7 @@ A República da África Central não é o país com a maior percepção de corru
 
 Coeficiente de correlação com o método de Pearson: -0.21
 
-Conforme esperávamos, o suporte social e a percepção de corrupção possuem uma fraca correlação negativa, o que explica a situação da República da África Central em relação a essas duas variáveis
+Conforme esperávamos, o suporte social e a percepção de corrupção possuem uma correlação negativa, o que explica a situação da República da África Central em relação a essas duas variáveis
 
 Pergunta 5: Pessoas generosas são mais felizes?
 
@@ -54,4 +54,4 @@ Pergunta 5: Pessoas generosas são mais felizes?
 
 Coeficiente de correlação com o método de Pearson: 0.35
 
-Portanto, a generosidade possui uma correlação positiva fraca com a felicidade
+Portanto, a generosidade possui uma correlação positiva com a felicidade
